@@ -1,0 +1,8 @@
+/vendor/
+/composer.lock
+/.worktrees/
+/auth.json
+/.env
+/.env.*
+/.secrets*
+.DS_Store
