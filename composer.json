@@ -29,21 +29,5 @@
     },
     "config": {
         "sort-packages": true
-    },
-    "archive": {
-        "exclude": [
-            "/.editorconfig",
-            "/.env",
-            "/.env.*",
-            "/.git",
-            "/.github",
-            "/.gitignore",
-            "/.secrets*",
-            "/.worktrees",
-            "/AGENTS.md",
-            "/auth.json",
-            "/composer.lock",
-            "/vendor"
-        ]
     }
 }
