@@ -1,0 +1,33 @@
+{
+    "name": "tonyputi/laravel-setup",
+    "description": "Shared Laravel project setup, tooling, and safe updates for workflows, AI guidelines, skills, and templates.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "dev",
+        "laravel",
+        "developer-tools",
+        "laravel-boost"
+    ],
+    "authors": [
+        {
+            "name": "Filippo Sallemi"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/tonyputi/laravel-setup/issues",
+        "source": "https://github.com/tonyputi/laravel-setup"
+    },
+    "suggest": {
+        "laravel/boost": "Discovers and generates the package's AI resources in supported Laravel applications."
+    },
+    "scripts": {
+        "validate-composer": "@composer validate --strict",
+        "ci": [
+            "@validate-composer"
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

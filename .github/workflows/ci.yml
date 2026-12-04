@@ -16,3 +16,10 @@ jobs:
     with:
       frameworks: yaml
       path: .github
+
+  composer:
+    name: Validate Composer
+    # yamllint disable-line rule:line-length
+    uses: tonyputi/.github/.github/workflows/test-php-app.yml@a051bf46215165203d2bde607a5b8e9e7f383855
+    with:
+      composer_script: ci
